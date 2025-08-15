@@ -1,0 +1,11 @@
+{
+  "arrowParens": "always",
+  "bracketSameLine": true,
+  "bracketSpacing": true,
+  "useTabs": false,
+  "tabWidth": 2,
+  "singleAttributePerLine": false,
+  "trailingComma": "all",
+  "singleQuote": false,
+  "maxWidth": 150
+}
